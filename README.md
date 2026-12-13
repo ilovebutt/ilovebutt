@@ -3,7 +3,7 @@
   <img width="38" height="38" alt="Spirit_webp-ezgif com-resize" src="https://github.com/user-attachments/assets/89cce1e5-46b0-4c61-80e4-f1798aba06cb" />
   <img src="https://komarev.com/ghpvc/?username=ilovebutt&label=yokai+scans!&style=plastic&color=blue" /> 
   <img width="38" height="38" alt="Spirit_webp-ezgif com-resize" src="https://github.com/user-attachments/assets/89cce1e5-46b0-4c61-80e4-f1798aba06cb" /> 
- <h3 align="center">i have commissions open! email Qahtnin505t@gmail.com if interested 👀</h1>
+ <h3 align="center">i have commissions open! email Qahtni505t@gmail.com if interested 👀</h1>
 <img width="492" height="492" alt="Untitled461_20261123121517(4)" src="https://github.com/user-attachments/assets/37070d69-7013-4070-9bc0-265aa74db44a" />
   <br><br>
   <a href="https://yokai.atabook.org/">ATABOOK!</a>
