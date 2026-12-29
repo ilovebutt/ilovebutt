@@ -5,7 +5,6 @@
   <img width="38" height="38" alt="Spirit_webp-ezgif com-resize" src="https://github.com/user-attachments/assets/89cce1e5-46b0-4c61-80e4-f1798aba06cb" /> 
     <br><br>
 <img width="576" height="336" alt="takugaku" src="https://github.com/user-attachments/assets/13cdf126-ede8-48b5-a504-bcff92800887" />
-
   <br><br>
   <a href="https://yokai.atabook.org/">ATABOOK!</a>
   <img src="https://github.com/user-attachments/assets/33c78647-4c82-47bb-b3f8-86e13faf6c1a" />
